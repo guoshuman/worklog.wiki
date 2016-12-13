@@ -1,9 +1,9 @@
-2016-12-12：  
+#2016-12-12：  
 1、针对jenkins_dinobot-preprocess这个项目，优化之前的python代码，实现多线程处理文件；  
 参考链接： http://www.cnblogs.com/kaituorensheng/p/4445418.html；http://www.liaoxuefeng.com/wiki/001374738125095c955c1e6d8bb493182103fac9270762a000/0013868323401155ceb3db1e2044f80b974b469eb06cb43000  
 2、参考dataTable框架，对数据输出的html尝试修改。（未成功）  
   
-2016-12-13：  
+#2016-12-13：  
 1、查看了家盟哥修改的jenkins_preprocess.py；   
 2、实现针对desc文件的处理，输出相对应的数组；  
 3、优化jenkins_preprocess.py，实现排序。  
