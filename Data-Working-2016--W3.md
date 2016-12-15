@@ -10,3 +10,5 @@
 参考连接：http://www.cnblogs.com/linyawen/archive/2012/03/15/2398292.html；http://stackoverflow.com/questions/613183/sort-a-python-dictionary-by-value
   
 2016-12-15:  
+1、阅读了一篇家盟哥推荐的关于git的文章；  
+文章链接：http://nvie.com/posts/a-successful-git-branching-model/  
