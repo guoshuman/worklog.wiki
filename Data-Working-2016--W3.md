@@ -12,4 +12,5 @@
 2016-12-15:  
 1、阅读了一篇家盟哥推荐的关于git的文章；  
 文章链接：http://nvie.com/posts/a-successful-git-branching-model/  
-2、优化formal_checker.py，对voice_data中的数据进行入库前的校验。
+2、优化formal_checker.py，使用set.difference替换了以前的shell的grep，运行速度更快。对voice_data中的数据进行入库前的校验。  
+
