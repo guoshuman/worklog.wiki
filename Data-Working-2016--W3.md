@@ -15,5 +15,5 @@
 2、优化formal_checker.py，使用set.difference替换了以前的shell的grep，运行速度更快。对voice_data中的数据进行入库前的校验。  
 
 2016-12-16:  
-1、对data-voice和medical中的desc文件了实现了迁移；
+1、对data-voice和medical中的desc文件了实现了迁移；  
 2、对迁移脚本desc_trace.py进行了优化。
