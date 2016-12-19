@@ -80,4 +80,8 @@ nning with Example Configurations](https://cwiki.apache.org/confluence/display/s
 **Solr可以通过REST 客户端，cURL命令，wget命令等方式来访问搜索。**  
 **1、进入[http://10.20.0.71:8983/solr/](http://10.20.0.71:8983/solr/)之后，选择techproducts，点击Query Tab，在q输入域中输入”solr”，然后点击”Execute Query”按钮，这时可以查到内容为solr的文件。**  
 **2、访问[http://10.20.0.71:8983/solr/techproducts/browse?q=solr](http://10.20.0.71:8983/solr/techproducts/browse?q=solr)。**  
- 
+  
+  
+  
+  
+今天完成到：成功导入文本文件，能够得到文件ID，但是不知道ID用来干嘛。
