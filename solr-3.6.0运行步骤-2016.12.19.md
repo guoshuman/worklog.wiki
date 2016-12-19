@@ -71,11 +71,11 @@ nning with Example Configurations](https://cwiki.apache.org/confluence/display/s
 **5、*<font color=#00ffff size=5>今天出现的问题,建立索引时运行：</font>*  
   
 	    #bin/post -c gettingstarted example/exampledocs/*.xml，  
-*无法得出正常结果。* **  
-    **解决方法：  
+*无法得出正常结果*。**  
+    **解决方法：**  
   
 	    #bin/solr start -e cloud -noprompt  
-    调用cloud这个例子可以正常建立*.xml的索引。**
+    **调用cloud这个例子可以正常建立*.xml的索引。**
 ##三、对solr中的例子techproducts的实现  
 **Solr可以通过REST 客户端，cURL命令，wget命令等方式来访问搜索。**  
 **1、进入[http://10.20.0.71:8983/solr/](http://10.20.0.71:8983/solr/)之后，选择techproducts，点击Query Tab，在q输入域中输入”solr”，然后点击”Execute Query”按钮，这时可以查到内容为solr的文件。**  
