@@ -3,10 +3,13 @@
 **1、linux/unix/OSX下下载.tgz的solr，windows下下载.zip的solr；**  
 **2、压缩文件下载好之后，输入以下命令**  
 	    $~/  
+  
 	    $tar zxf solr-x.y.z.tgz  
+  
 **安装solr文件；**  
 **3、运行solr文件：**  
 **linux下：**	    $bin/solr start  
+  
 **windows下：**	    bin\solr.cmd start  
   
 **4、一般情况下，solr都是在背后运行，特别是unix/linux下，如果我们想让它在前端运行，只需要：**  
@@ -27,11 +30,17 @@ nning with Example Configurations](https://cwiki.apache.org/confluence/display/s
 ##二、建立索引  
 **1、执行**  
 	    #bin/post -c gettingstarted docs/  
+  
 	    #bin/post -c gettingstarted docs/  
+  
 	    java -classpath /solr-5.0.0/dist/solr-core-5.0.0.jar -Dauto=yes -Dc=gettingstarted -Ddata=files -Drecursive=yes org.apache.solr.util.SimplePostTool docs/  
+  
 	    SimplePostTool version 5.0.0  
+  
 	    Posting files to [base] url http://localhost:8983/solr/gettingstarted/update...  
+  
 	    Entering auto mode. File endings considered are xml,json,csv,pdf,doc,docx,ppt,pptx,xls,xlsx,odt,odp,ods,ott,otp,ots,rtf,htm,html,txt,log  
+  
 	    Entering recursive mode, max depth=999, delay=0s  
 	    Indexing directory docs (3 files, depth=0)  
 	    POSTing file index.html (text/html) to [base]/extract  
