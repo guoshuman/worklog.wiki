@@ -68,7 +68,7 @@ nning with Example Configurations](https://cwiki.apache.org/confluence/display/s
   
 	    #bin/post -c gettingstarted example/exampledocs/books.csv  
   
-<font color=#DC143C size=5>今天出现的问题,建立索引时运行：  
+<font color=#DC143C size=5>今天出现的问题,建立索引时运行：</font>  
   
-	    #bin/post -c gettingstarted example/exampledocs/*.xml，无法得出正常结果。</font>  
+	    #bin/post -c gettingstarted example/exampledocs/*.xml，无法得出正常结果。  
 
