@@ -71,7 +71,7 @@ nning with Example Configurations](https://cwiki.apache.org/confluence/display/s
 **5、<font color=#00ffff size=5>今天出现的问题,建立索引时运行：</font>**  
   
 	    #bin/post -c gettingstarted example/exampledocs/*.xml，  
-** *无法得出正常结果*。**  
+*无法得出正常结果*。  
 **解决方法：**  
   
 	    #bin/solr start -e cloud -noprompt  
