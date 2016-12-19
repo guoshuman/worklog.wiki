@@ -67,11 +67,9 @@ nning with Example Configurations](https://cwiki.apache.org/confluence/display/s
 **4、为CSV文件建立索引**  
   
 	    #bin/post -c gettingstarted example/exampledocs/books.csv  
-
-color=#DC143C 今天出现的问题：  
-color=#DC143C建立索引时运行：	    #bin/post -c gettingstarted example/exampledocs/*.xml，无法得出正常结果。  
-<font color=red>今天出现的问题：</font>  
-<font color=red>建立索引时运行：  
+  
+<font color=#DC143C>今天出现的问题：</font>  
+<font color=#DC143C>建立索引时运行：  
   
 	    #bin/post -c gettingstarted example/exampledocs/*.xml，无法得出正常结果。</font>  
 
