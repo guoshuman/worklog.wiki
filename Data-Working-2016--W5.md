@@ -1,16 +1,16 @@
 ##2016-12-26：  
 1、首先，熟悉curl指令，利用curl指令来形成一个HTTP POST请求，比如  
     
-	    curl http://localhost:8983/solr/my_collection/update -H "Content-Type: text/xml" --data-binary '  
+	curl http://localhost:8983/solr/my_collection/update -H "Content-Type: text/xml" --data-binary '  
 如果post一个.xml文件，可以  
     
-	    curl http://localhost:8983/solr/my_collection/update -H "Content-Type: text/xml" --data-binary @myfile.xml。  
+	curl http://localhost:8983/solr/my_collection/update -H "Content-Type: text/xml" --data-binary @myfile.xml。  
 以下是一个导入txt文件，以tab(%09)为分隔符的指令。例：  
     
-	    curl 'http://localhost:8983/solr/update/csv?commit=true&separator=%09&escape=%5c' --data-binary @*.txt  
+	curl 'http://localhost:8983/solr/update/csv?commit=true&separator=%09&escape=%5c' --data-binary @*.txt  
 如果文本文档第一行并没有定义每一列的field，可以用如下命令将field加入，这样就不需要将所有文档重新修改了，主要用的是fieldnames=value：  
   
-	    curl 'http://localhost:8983/solr/update/csv?commit=true&separator=%09&escape=%5c&fieldnames=id,content' --data-binary @*.txt  
+	curl 'http://localhost:8983/solr/update/csv?commit=true&separator=%09&escape=%5c&fieldnames=id,content' --data-binary @*.txt  
 escape是指对读取数据中的一些特殊字符跳过，或者说忽视。  
 2、在对txt等二进制文件运行curl指令是进行一个执行更新，但是其实这个时候并没有将文件post上去，类似于暂存到某一处，curl完所有我们想上传的文件之后，执行一个post指令，solr中存储的数据会全部更新。  
 3、高亮颜色改变以及对没有指定id而出现的默认id的显示跟要求不一样。  
