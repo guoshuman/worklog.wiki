@@ -1,4 +1,4 @@
-##2016-12-26  
+##2016-12-26：  
 1、首先，熟悉curl指令，利用curl指令来形成一个HTTP POST请求，比如  
     
 	    curl http://localhost:8983/solr/my_collection/update -H "Content-Type: text/xml" --data-binary '  
