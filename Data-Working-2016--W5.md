@@ -24,4 +24,4 @@ escape是指对读取数据中的一些特殊字符跳过，或者说忽视。
    
 ##2016-12-28:  
 ####1、首先说一下昨天存在的问题：还是info格式，已经把代码改到最极致的简单，只是读入写出，但还是ascall格式，为什么呀！！
-2、继续今天的solr。
+2、继续今天的solr。[Transforming Result Documents](https://cwiki.apache.org/confluence/display/solr/Transforming+Result+Documents)，在这一模块中，主要是针对查询结果设置文档返回信息，其中，我们要先熟悉一些基本概念：  
