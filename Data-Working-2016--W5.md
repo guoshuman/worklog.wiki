@@ -25,3 +25,10 @@ escape是指对读取数据中的一些特殊字符跳过，或者说忽视。
 ##2016-12-28:  
 ####1、首先说一下昨天存在的问题：还是info格式，已经把代码改到最极致的简单，只是读入写出，但还是ascall格式，为什么呀！！
 2、继续今天的solr。[Transforming Result Documents](https://cwiki.apache.org/confluence/display/solr/Transforming+Result+Documents)，在这一模块中，主要是针对查询结果设置文档返回信息，其中，我们要先熟悉一些基本概念：  
+fl: 是逗号分隔的列表，用来指定文档结果中应返回的 Field 集。默认为 “*”，指所有的字段  
+defType: 指定query parser，常用defType=lucene, defType=dismax, defType=edismax  
+q: query  
+q.alt: 当q字段为空时，用于设置缺省的query，通常设置q.alt为*:*  
+qf: query fields，指定solr从哪些field中搜索  
+pf: 用于指定一组field，当query完全匹配pf指定的某一个field时，来进行boost  
+fq: filter query，过虑查询  
