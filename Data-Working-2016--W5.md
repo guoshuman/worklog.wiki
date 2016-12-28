@@ -33,4 +33,4 @@ qf: query fields，指定solr从哪些field中搜索
 pf: 用于指定一组field，当query完全匹配pf指定的某一个field时，来进行boost  
 fq: filter query，过虑查询  
 3、[MoreLikeThis](https://cwiki.apache.org/confluence/display/solr/MoreLikeThis)模块中，主要是对相似document的整理，在检索的时候，可以得到与检索内容相似的其他内容。  
-4、
+4、[RequestHandlers and SearchComponents in SolrConfig](https://cwiki.apache.org/confluence/display/solr/RequestHandlers+and+SearchComponents+in+SolrConfig)这个模块讲了设置请求处理程序，比如我们常用的/select、/browse、/update等。  
