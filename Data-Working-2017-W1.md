@@ -5,5 +5,12 @@
 4、开始看Oracle数据库。  
   
 ##2017-01-04：  
+1、首先实现了对上传文档的分类，目前分info、txt、desc这三种；主要是在配置文件中对facete进行设置；  
+2、之前的脚本在处理txt这类文档时太慢，所以准备使用curl语句。首先，在post info文件的语法是：  
   
+curl 'http://localhost:8983/solr/voice/update?rowid=id&literal.type=info&commit=true&separator=%09&escape=%5c' --data-binary @*.info -H 'Content-type:application/csv'  
+rowid=id，表示把id值设置为行数，literal.<fieldname>用来设置type,用curl语句比一行一行标注明显快很多；  
+####3、现在用curl语句只是单独使用，还没有串起来；  
+4、创立了medical库，但是文本文件都还没上传。  
+
 ##2017-01-05：  
