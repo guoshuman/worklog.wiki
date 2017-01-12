@@ -2,4 +2,6 @@
 1、查阅[python-pysolr](http://python-pysolr.sourcearchive.com/documentation/2.0.14-1/index.html)文档，查看pysolr源码，但是发现pysolr除了基本的添加文档、删除、查询功能外，其他功能很少，而且不是很灵活，使用起来不是很方便；  
 2、但是solrJ中就有很好的各种函数，所以准备参考solrJ中的源码来写脚本实现功能。  
  
-
+##2017-1-12：  
+1、对于用python添加新的field没有大的进展，发现了一个非锁定ID的弊端，虽然所有数据已经上传到solr，但是在检索的时候数据显示有很大的问题。显示出来很多一样的内容，无法实现覆盖或者消重。  
+2、更改之前的数据检查工具。  
