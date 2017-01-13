@@ -10,7 +10,7 @@
 1、昨天solr出现的问题在重新curl一次数据之后就好了，不明白昨天的bug是怎么出来的。  
 2、查看solr文档，对常用参数做了一个简单总结，对request元素总结一下，fielde添加暂时搁置。  
 3、solr文档69页，记录了常用的字段属性设置。   
-4、solr文档77页介绍了一种添加fielde的方法，  
+4、solr文档77页介绍了一种添加field的方法，  
   
 	    curl -X POST -H 'Content-type:application/json' --data-binary '{
 	    "add-field":{
