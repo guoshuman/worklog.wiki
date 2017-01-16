@@ -9,5 +9,5 @@
 注释掉，重新启动solr就可以了，此时在conf文件夹中除了有manage-schema之外，还会出现schema.xml.bak，将schema.xml.bak删除就可以了。   
 3、有添加就有删除，对应的删除field的命令：  
   
-        curl -X POST -H 'Content-type:application/json' --data-binary '{"delete-field" : { "name":"sell-by" }}'http://localhost:8983/solr/gettingstarted/schema   
+        curl -X POST -H 'Content-type:application/json' --data-binary '{"delete-field" : { "name":"sell-by" }}'http://localhost:8983/solr/voice/schema   
 
