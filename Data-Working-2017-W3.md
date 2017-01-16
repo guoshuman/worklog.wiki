@@ -20,4 +20,7 @@
   
         curl -X POST -H 'Content-type:application/json' --data-binary '{"delete-copy-field":{ "source":"shelf", "dest":"location" }}' http://localhost:8983/solr/gettingstarted/schema  
 
+4、我们在添加新的field之前肯定是要判断一下原来有没有这个field，所以要得到一个field列表，用如下命令：  
+  
+        curl http://localhost:8983/solr/voice/schema/fields?wt=json  
 
