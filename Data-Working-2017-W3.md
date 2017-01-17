@@ -27,4 +27,5 @@
    
 ##2017-01-17:  
 1、完成一个change_field.py的脚本，里面实现了检查field,添加field、copyfield,删除field、copyfield的功能；  
-2、
+2、封装类changeField，改进了pysolr_info.py脚本，对缺失的field实现了自动添加，info文件的field默认第一行；  
+3、
