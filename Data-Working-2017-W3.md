@@ -1,4 +1,4 @@
-##2071-01-16:
+##2017-01-16:
 1、现对formal_checker.py出现的一些小问题进行了修改；  
 2、solr中完成了对未知field的添加，主要是使用以下命令：  
   
@@ -24,4 +24,6 @@
   
         curl http://localhost:8983/solr/voice/schema/fields?wt=json  
 其中wt=json表示的是输出方式为json输出。  
-
+   
+##2017-01-17:  
+1、
