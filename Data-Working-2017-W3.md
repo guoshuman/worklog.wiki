@@ -26,4 +26,5 @@
 其中wt=json表示的是输出方式为json输出。  
    
 ##2017-01-17:  
-1、
+1、完成一个change_field.py的脚本，里面实现了检查field,添加field、copyfield,删除field、copyfield的功能；  
+2、
