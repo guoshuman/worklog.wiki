@@ -28,4 +28,6 @@
 ##2017-01-17:  
 1、完成一个change_field.py的脚本，里面实现了检查field,添加field、copyfield,删除field、copyfield的功能；  
 2、封装类changeField，改进了pysolr_info.py脚本，对缺失的field实现了自动添加，info文件的field默认第一行；  
-3、
+3、改进了pysolr_desc.py脚本，以第一列来识别field，来创建检索。这个脚本可以完成对voice和medical的desc文件建立索引，只要注意改一下路径就可以。目前路径不是活的。  
+  
+对medical的desc文件得到fields的list的时候，用curl http://localhost:8983/solr/medical/schema/fields?wt=csv得不到所有的fields，还没找到原因，这样导致有些判断不准确。
