@@ -34,4 +34,6 @@
   
 ##2017-01-18:  
 1、昨天的问题已解决，在得到已有的fields列表时，不再用CSV格式的，读出json格式，是一个字典，从中筛选出我们想要的fields，这样能保证我们想要的fields的完整；  
-2、
+2、在类changeField中添加了一个新函数：deleteIndex，用来删除同一类型下字段相同的document，添加之后改进了info、txt、desc文件的post脚本，使每次post新的document之前会先判断之前有没有document，有的话先删除，再post；  
+3、将已完成的txt、info、desc脚本封装到solrAdd类中，使用的时候调用函数，完成了一个run.py的调用脚本，可以一次实现对一个库的添加。  
+4、新创建一个txt库来测试脚本，在调用solrAdd类中的函数前，要先调用changeField类中的添加field函数，完成一些基本的field添加，然后修改solrconfig.xml中的分类模块，然后调用post函数完成索引的建立。  
