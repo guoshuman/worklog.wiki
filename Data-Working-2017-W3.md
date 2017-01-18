@@ -31,3 +31,7 @@
 3、改进了pysolr_desc.py脚本，以第一列来识别field，来创建检索。这个脚本可以完成对voice和medical的desc文件建立索引，只要注意改一下路径就可以。目前路径不是活的。  
   
 对medical的desc文件得到fields的list的时候，用curl http://localhost:8983/solr/medical/schema/fields?wt=csv得不到所有的fields，还没找到原因，这样导致有些判断不准确。
+  
+##2017-01-18:  
+1、昨天的问题已解决，在得到已有的fields列表时，不再用CSV格式的，读出json格式，是一个字典，从中筛选出我们想要的fields，这样能保证我们想要的fields的完整；  
+2、
