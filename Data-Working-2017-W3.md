@@ -37,3 +37,8 @@
 2、在类changeField中添加了一个新函数：deleteIndex，用来删除同一类型下字段相同的document，添加之后改进了info、txt、desc文件的post脚本，使每次post新的document之前会先判断之前有没有document，有的话先删除，再post；  
 3、将已完成的txt、info、desc脚本封装到solrAdd类中，使用的时候调用函数，完成了一个run.py的调用脚本，可以一次实现对一个库的添加。  
 4、新创建一个txt库来测试脚本，在调用solrAdd类中的函数前，要先调用changeField类中的添加field函数，完成一些基本的field添加，然后修改solrconfig.xml中的分类模块，然后调用post函数完成索引的建立。  
+  
+##2017-01-19:  
+1、将类中的函数写好注释，在changeField类中添加了一个初始化函数initialization()， 用来对新建的库进行初始化；  
+2、完成类API，其中函数getPort()用来根据主子段q和匹配字段fq（fq和q最好不要是中文）来得到匹配数据的json格式；  
+2、完成文档README.md。
